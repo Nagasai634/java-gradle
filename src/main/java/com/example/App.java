@@ -1,5 +1,3 @@
-src/main/java/com/example/App.java
-
 package com.example;
 
 import com.sun.net.httpserver.HttpExchange;
